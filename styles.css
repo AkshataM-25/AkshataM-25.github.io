@@ -553,8 +553,8 @@ html[data-theme="light"] .kpi-value {
 
 .portrait-frame {
   position: relative;
-  width: min(390px, 100%);
-  aspect-ratio: 4 / 5;
+  width: min(410px, 100%);
+  aspect-ratio: 1 / 1;
   border-radius: var(--radius-lg);
   padding: 10px;
   background: linear-gradient(155deg, rgba(226, 185, 75, 0.35), rgba(56, 189, 248, 0.22) 55%, rgba(15, 23, 42, 0.6));
@@ -565,7 +565,7 @@ html[data-theme="light"] .kpi-value {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 15%;
+  object-position: center 20%;
   border-radius: calc(var(--radius-lg) - 6px);
   display: block;
 }
