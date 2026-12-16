@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akshata Majgaonkar | Computer Engineering, AI &amp; Automation Systems</title>
+  <meta name="description" content="Portfolio of Akshata Majgaonkar — Computer Engineering undergraduate (9.06 CGPA), Junior Design Engineer Intern delivering live industrial EOL automation, TE AI Cup 2026 Winner, Govt. Copyright holder, Published Researcher &amp; Zonal Chess Champion." />
+  <meta property="og:title" content="Akshata Majgaonkar — AI, Automation &amp; Software Engineer" />
+  <meta property="og:description" content="Bridging industrial hardware precision with scalable AI and cloud software — shipping production systems before graduation." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/akshata-portrait.jpg" />
+
+  <!-- Typography: Outfit (display), Plus Jakarta Sans (body), JetBrains Mono (code/metrics), Noto Sans JP (Japanese) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;600;700&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Favicon inline SVG -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070b14'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%23e2b94b' stroke-width='2.5'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='26' fill='%23e2b94b'%3EAM%3C/text%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle architectural background grid & ambient glow -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--gold" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--cyan" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Akshata Majgaonkar Home">
+        <span class="brand-monogram">AM<span class="accent-dot">.</span></span>
+        <span class="brand-text">Akshata Majgaonkar</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#why-shortlist">Impact</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#beyond-code">Leadership &amp; Edge</a>
+        <a href="#education">Education</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Switch Light / Midnight Theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="assets/docs/Akshata_Majgaonkar_Resume.pdf" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+          Resume
+        </a>
+        <a href="#contact" class="btn btn-primary btn-sm">Hire / Connect</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#why-shortlist">Impact</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#credentials">Credentials</a>
+      <a href="#beyond-code">Leadership &amp; Edge</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <a href="assets/docs/Akshata_Majgaonkar_Resume.pdf" target="_blank" rel="noopener" class="btn btn-primary">Download Resume PDF</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO: Above-the-Fold Recruiter Instant-Shortlist Showcase -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill reveal">
+            <span class="pulse-dot"></span>
+            <span>Open to SDE, AI &amp; Automation Roles &bull; Pune, India</span>
+          </div>
+
+          <h1 class="hero-title reveal">
+            Akshata <span class="text-gradient">Majgaonkar</span>
+          </h1>
+
+          <p class="hero-role reveal">
+            Computer Engineering Scholar &bull; Production AI &amp; Industrial Automation Builder
+          </p>
+
+          <p class="hero-tagline reveal">
+            &ldquo;Bridging industrial hardware precision with scalable AI and cloud software &mdash;
+            <strong>shipping live production systems before graduation.</strong>&rdquo;
+          </p>
+
+          <p class="hero-summary reveal">
+            B.Tech Computer Engineering student at <strong>PCCoE, Pune (9.06 CGPA)</strong> with hands-on
+            industrial experience delivering <strong>4 live End-of-Line (EOL) automation systems</strong>,
+            backed by a <strong>Government of India Copyright</strong>, an <strong>IJARSCT Research Publication</strong>,
+            and the <strong>TE Connectivity AI Cup 2026 Award</strong>.
+          </p>
+
+          <!-- Direct Action & Social Bar -->
+          <div class="hero-cta-row reveal">
+            <a href="assets/docs/Akshata_Majgaonkar_Resume.pdf" target="_blank" rel="noopener" class="btn btn-primary">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg>
+              View / Download Resume
+            </a>
+            <a href="https://www.linkedin.com/in/akshata-majgaonkar-2ba51627b/" target="_blank" rel="noopener" class="btn btn-glass">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/AkshataM-25" target="_blank" rel="noopener" class="btn btn-glass">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+              GitHub
+            </a>
+            <button type="button" class="btn btn-ghost copy-trigger" data-copy="akshatam2511@gmail.com" title="Copy Email Address">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              akshatam2511@gmail.com
+            </button>
+          </div>
+
+          <!-- Recruiter Quick-Scan Proof Strip -->
+          <div class="kpi-strip reveal">
+            <div class="kpi-card">
+              <span class="kpi-value">9.06<span class="kpi-unit">/10</span></span>
+              <span class="kpi-label">B.Tech CGPA &bull; 94.46% Diploma</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-value">4 Live</span>
+              <span class="kpi-label">Industrial EOL Apps Shipped</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-value">IP + DOI</span>
+              <span class="kpi-label">Govt. Copyright &amp; Paper</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-value">61k+</span>
+              <span class="kpi-label">Salesforce Trailhead Pts</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portrait Column -->
+        <div class="hero-visual reveal">
+          <div class="portrait-frame">
+            <div class="frame-corner frame-corner--tl" aria-hidden="true"></div>
+            <div class="frame-corner frame-corner--br" aria-hidden="true"></div>
+            <img
+              src="assets/img/akshata-portrait.jpg"
+              alt="Akshata Majgaonkar — Computer Engineering Student &amp; Junior Design Engineer Intern"
+              class="portrait-img"
+              width="1000"
+              height="1500"
+            />
+            <div class="portrait-overlay"></div>
+
+            <!-- Floating micro-credential badges -->
+            <div class="float-badge float-badge--top">
+              <span class="badge-icon">&#9812;</span>
+              <div>
+                <strong>Zonal Chess Winner</strong>
+                <span>IEDSSA Champion</span>
+              </div>
+            </div>
+
+            <div class="float-badge float-badge--bottom">
+              <span class="badge-icon jp-glyph">&#26085;</span>
+              <div>
+                <strong>Japanese JLPT N5</strong>
+                <span>SPPU Foreign Languages</span>
+              </div>
+            </div>
+          </div>
+
+          <blockquote class="signature-quote">
+            <span class="quote-mark">&ldquo;</span>
+            Checkmate in chess, precision in code &mdash; every move engineered for measurable impact.
+            <span class="quote-mark">&rdquo;</span>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY SHORTLIST ME: 3-Pillar Executive Summary -->
+    <section class="section section-alt" id="why-shortlist">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Recruiter Snapshot &bull; Why Shortlist Akshata</span>
+          <h2>Proven Execution Across Production, Research &amp; Leadership</h2>
+          <p class="section-sub">
+            &ldquo;Great engineers don&rsquo;t wait for graduation to solve real-world problems &mdash; they ship, validate, and lead early.&rdquo;
+          </p>
+        </div>
+
+        <div class="pillar-grid">
+          <article class="pillar-card reveal">
+            <div class="pillar-num">01</div>
+            <h3>Production-Tested Engineering</h3>
+            <p>
+              Built and deployed <strong>four live Python &amp; Arduino End-of-Line (EOL) industrial testing systems</strong>
+              at SingleSource Electronics &mdash; automating hardware serial acquisition, barcode generation, database logging, and daily reporting.
+            </p>
+            <div class="pillar-tags">
+              <span>Python Automation</span>
+              <span>Serial Hardware</span>
+              <span>Live Deployment</span>
+            </div>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-num">02</div>
+            <h3>Verified Innovation &amp; IP</h3>
+            <p>
+              Awarded <strong>Best Deployment Opportunities at TE Connectivity AI Cup 2026</strong>, authored a
+              peer-reviewed <strong>IJARSCT research publication</strong> (Impact Factor 7.53), and hold a
+              <strong>Government of India Copyright</strong>.
+            </p>
+            <div class="pillar-tags">
+              <span>TE AI Cup &rsquo;26</span>
+              <span>Govt. Copyright</span>
+              <span>IJARSCT DOI</span>
+            </div>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-num">03</div>
+            <h3>Strategic Leader &amp; Polyglot</h3>
+            <p>
+              <strong>Student of the Year</strong>, <strong>ACM-W Technical Head</strong>, <strong>IoT Club Secretary</strong>,
+              and <strong>IEDSSA Zonal Chess Winner</strong> &mdash; combining analytical composure with global readiness
+              through <strong>Japanese (JLPT N5)</strong> studies.
+            </p>
+            <div class="pillar-tags">
+              <span>ACM-W Tech Head</span>
+              <span>Chess Champion</span>
+              <span>Japanese N5</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE TIMELINE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Industrial Track Record</span>
+          <h2>Engineering Experience</h2>
+          <p class="section-sub">
+            &ldquo;Where software meets the shop floor &mdash; turning manual testing bottlenecks into automated reliability.&rdquo;
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker">
+              <span class="dot"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="badge badge-gold">Production Internship</span>
+                  <h3>Junior Design Engineer Intern</h3>
+                  <p class="company">SingleSource Electronics &bull; Pune, Maharashtra</p>
+                </div>
+                <span class="date-pill">May 2025 &ndash; Nov 2026</span>
+              </div>
+              <ul class="impact-list">
+                <li>Developed Python-based automation software for <strong>End-of-Line (EOL) testing machines</strong>, delivering <strong>four live industrial applications</strong> &mdash; three for automotive lighting systems and one for charger-pin testing.</li>
+                <li>Architected automated test parameter workflows, real-time data acquisition, and <strong>Arduino&ndash;Python serial communication</strong> for deterministic hardware&ndash;software integration.</li>
+                <li>Engineered automated pipelines for <strong>daily test report generation, database updates, and barcode printing</strong>, accelerating throughput and eliminating manual errors.</li>
+                <li>Executed end-to-end development, debugging, validation, and <strong>live production hardware deployment</strong> alongside senior engineers.</li>
+              </ul>
+              <div class="tech-row">
+                <span>Python</span><span>Arduino Serial</span><span>EOL Test Automation</span><span>Database Sync</span><span>Barcode Systems</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker">
+              <span class="dot"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="badge badge-cyan">Industrial Training</span>
+                  <h3>Industrial Training Intern &ndash; PLC Programming</h3>
+                  <p class="company">Patil Automation Pvt. Ltd. &bull; Chakan, Pune</p>
+                </div>
+                <span class="date-pill">Jun 2023 &ndash; Jul 2023</span>
+              </div>
+              <ul class="impact-list">
+                <li>Learned PLC programming fundamentals and implemented logic programs covering <strong>PLC I/O operations and program testing</strong>.</li>
+                <li>Observed <strong>industrial robots and shop-floor automation systems</strong> to understand real-world manufacturing control workflows.</li>
+              </ul>
+              <div class="tech-row">
+                <span>PLC Logic</span><span>I/O Operations</span><span>Industrial Robotics</span><span>Shop-Floor Workflows</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SHOWCASE -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-head section-head--row reveal">
+          <div>
+            <span class="eyebrow">Selected Builds &amp; Research</span>
+            <h2>Projects That Ship &amp; Scale</h2>
+            <p class="section-sub">
+              &ldquo;Ideas earn applause; deployed systems, copyrights, and citations earn trust.&rdquo;
+            </p>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-filter="all" type="button">All (5)</button>
+            <button class="filter-btn" data-filter="ai" type="button">AI &amp; Vision</button>
+            <button class="filter-btn" data-filter="iot" type="button">IoT &amp; Hardware</button>
+            <button class="filter-btn" data-filter="web" type="button">Full-Stack &amp; Cloud</button>
+          </div>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+          <!-- Project 1: TE AI Cup -->
+          <article class="project-card project-card--featured reveal" data-category="ai">
+            <div class="project-top">
+              <span class="badge badge-gold">Award Winner &bull; TE AI Cup 2026</span>
+              <span class="project-date">Jul 2026</span>
+            </div>
+            <h3>AI-Powered Generator with Dynamic Ishikawa &amp; 5-Why Analysis</h3>
+            <p>
+              Industrial root-cause engineering solution selected for the <strong>Best Deployment Opportunities Award</strong>
+              at the TE Connectivity AI Cup 2026 (AUT Speyer), automating dynamic Fishbone (Ishikawa) and 5-Why diagnostic workflows.
+            </p>
+            <div class="project-meta">
+              <span><strong>Recognition:</strong> Best Deployment Opportunities</span>
+              <button class="text-link cert-open-btn" data-cert="te-ai-cup" type="button">Inspect Award Certificate &rarr;</button>
+            </div>
+            <div class="tech-row">
+              <span>Generative AI</span><span>Root-Cause Analysis</span><span>Ishikawa &amp; 5-Why</span><span>Industrial Deployment</span>
+            </div>
+          </article>
+
+          <!-- Project 2: AI DMS -->
+          <article class="project-card reveal" data-category="ai web">
+            <div class="project-top">
+              <span class="badge badge-cyan">Industry-Sponsored &bull; Ongoing</span>
+              <span class="project-date">Ongoing</span>
+            </div>
+            <h3>AI-Based Document Management System (DMS)</h3>
+            <p>
+              Scalable and secure enterprise DMS combining <strong>OCR and NLP</strong> for automated document classification,
+              data preprocessing, entity &amp; metadata extraction, database integration, and cloud-based indexing.
+            </p>
+            <div class="tech-row">
+              <span>OCR</span><span>NLP</span><span>Entity Extraction</span><span>Cloud Indexing</span><span>Databases</span>
+            </div>
+          </article>
+
+          <!-- Project 3: IoT RFID Attendance -->
+          <article class="project-card reveal" data-category="iot web">
+            <div class="project-top">
+              <span class="badge badge-slate">IoT + Cloud Full-Stack</span>
+              <span class="project-date">Sept 2025 &ndash; Nov 2025</span>
+            </div>
+            <h3>Cloud-Integrated IoT RFID Attendance System</h3>
+            <p>
+              End-to-end real-time attendance platform integrating <strong>NodeMCU (ESP8266) &amp; RFID</strong> hardware
+              with a <strong>React + Supabase</strong> cloud dashboard featuring selfie verification, duplicate scan prevention,
+              real-time synchronization, and automated PDF/Excel reports.
+            </p>
+            <div class="tech-row">
+              <span>NodeMCU ESP8266</span><span>RFID</span><span>React</span><span>Supabase</span><span>PDF/Excel Export</span>
+            </div>
+          </article>
+
+          <!-- Project 4: Smart Assistant for Plant Care -->
+          <article class="project-card reveal" data-category="ai web">
+            <div class="project-top">
+              <span class="badge badge-gold">Govt. of India Copyrighted</span>
+              <span class="project-date">Jan 2025 &ndash; Apr 2025</span>
+            </div>
+            <h3>AI-Based Smart Assistant for Plant Care</h3>
+            <p>
+              AI-assisted plant health monitoring web application built with <strong>React</strong>, delivering structured
+              workflows for plant care management. Officially <strong>Copyright Registered with the Government of India</strong>
+              (Certificate No. <code>LD-20250169618</code>).
+            </p>
+            <div class="project-meta">
+              <span><strong>ROC Date:</strong> 01 Aug 2025</span>
+              <button class="text-link cert-open-btn" data-cert="copyright" type="button">View Copyright Certificate &rarr;</button>
+            </div>
+            <div class="tech-row">
+              <span>React</span><span>AI Health Monitoring</span><span>UI Engineering</span><span>Registered IP</span>
+            </div>
+          </article>
+
+          <!-- Project 5: Virtual Mouse -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-top">
+              <span class="badge badge-cyan">Published Research &bull; IJARSCT</span>
+              <span class="project-date">Nov 2023 &ndash; Mar 2024</span>
+            </div>
+            <h3>Virtual Mouse Using Hand Gestures</h3>
+            <p>
+              Real-time computer vision accessibility tool using <strong>OpenCV and MediaPipe</strong> for touchless
+              gesture-based cursor tracking and click actions. Research paper published in <strong>IJARSCT</strong>
+              (Vol. 4, Issue 1, Impact Factor 7.53, <code>DOI: 10.48175/568</code>).
+            </p>
+            <div class="project-meta">
+              <span><strong>ISSN:</strong> 2581-9429</span>
+              <button class="text-link cert-open-btn" data-cert="ijarsct" type="button">View Publication Certificate &rarr;</button>
+            </div>
+            <div class="tech-row">
+              <span>Python</span><span>OpenCV</span><span>MediaPipe</span><span>Computer Vision</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL ARSENAL -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Engineering Stack</span>
+          <h2>Technical Arsenal</h2>
+          <p class="section-sub">
+            &ldquo;Versatility from silicon-level serial communication to cloud databases and computer vision.&rdquo;
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group reveal">
+            <h3>Programming Languages</h3>
+            <div class="skill-pills">
+              <span class="skill-pill skill-pill--strong">Python</span>
+              <span class="skill-pill skill-pill--strong">Java</span>
+              <span class="skill-pill skill-pill--strong">SQL</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3>Computer Science Core</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">Data Structures &amp; Algorithms</span>
+              <span class="skill-pill">Object-Oriented Programming</span>
+              <span class="skill-pill">DBMS</span>
+              <span class="skill-pill">Distributed Systems</span>
+              <span class="skill-pill">SDLC</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3>Databases &amp; Cloud</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">PostgreSQL</span>
+              <span class="skill-pill">MySQL</span>
+              <span class="skill-pill">MongoDB</span>
+              <span class="skill-pill">Supabase</span>
+              <span class="skill-pill">Salesforce Trailhead</span>
+              <span class="skill-pill">AWS Fundamentals</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3>AI, Web &amp; Embedded Hardware</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">OpenCV</span>
+              <span class="skill-pill">MediaPipe</span>
+              <span class="skill-pill">OCR &amp; NLP</span>
+              <span class="skill-pill">React</span>
+              <span class="skill-pill">Git</span>
+              <span class="skill-pill">Arduino &amp; Arduino IDE</span>
+              <span class="skill-pill">NodeMCU (ESP8266)</span>
+              <span class="skill-pill">RFID &amp; Serial Comm.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VERIFIED CERTIFICATES & CREDENTIALS GALLERY -->
+    <section class="section section-alt" id="credentials">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Verified Credentials &amp; Official Documents</span>
+          <h2>Certifications, Honors &amp; Publications</h2>
+          <p class="section-sub">
+            Click any certificate below to inspect the official high-resolution document or open its PDF.
+          </p>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card reveal" data-cert="te-ai-cup" tabindex="0" role="button" aria-label="Inspect TE Connectivity AI Cup 2026 Certificate">
+            <div class="cert-thumb-wrap">
+              <img src="assets/certs/cert-te-ai-cup.jpg" alt="TE Connectivity AI Cup 2026 Certificate" />
+              <span class="cert-zoom-chip">Inspect Document</span>
+            </div>
+            <div class="cert-body">
+              <span class="cert-issuer">TE Connectivity &bull; AUT Speyer</span>
+              <h3>Best Deployment Opportunities &mdash; TE AI Cup 2026</h3>
+              <p>Awarded July 16, 2026 for AI-Powered Generator with Dynamic Ishikawa &amp; 5-Why Analysis.</p>
+            </div>
+          </article>
+
+          <article class="cert-card reveal" data-cert="copyright" tabindex="0" role="button" aria-label="Inspect Government of India Copyright Certificate">
+            <div class="cert-thumb-wrap">
+              <img src="assets/certs/cert-copyright.jpg" alt="Government of India Copyright Certificate" />
+              <span class="cert-zoom-chip">Inspect Document</span>
+            </div>
+            <div class="cert-body">
+              <span class="cert-issuer">Copyright Office, Govt. of India</span>
+              <h3>Registered Copyright &mdash; Smart Assistant For Plant Care</h3>
+              <p>Certificate No. <code>LD-20250169618</code> &bull; App No. <code>4333/2025-CO/L</code> &bull; ROC 01/08/2025.</p>
+            </div>
+          </article>
+
+          <article class="cert-card reveal" data-cert="nptel-ds" tabindex="0" role="button" aria-label="Inspect NPTEL Distributed Systems Certificate">
+            <div class="cert-thumb-wrap">
+              <img src="assets/certs/cert-nptel-ds.jpg" alt="NPTEL Distributed Systems Elite Silver Certificate" />
+              <span class="cert-zoom-chip">Inspect Document</span>
+            </div>
+            <div class="cert-body">
+              <span class="cert-issuer">IIT Kanpur &bull; NPTEL (MoE, Govt. of India)</span>
+              <h3>Distributed Systems &mdash; Elite + Silver (79%)</h3>
+              <p>Assignments 24.58/25 &bull; Proctored Exam 54/75 &bull; 3 Credits Recommended (Jul&ndash;Sep 2026).</p>
+            </div>
+          </article>
+
+          <article class="cert-card reveal" data-cert="ijarsct" tabindex="0" role="button" aria-label="Inspect IJARSCT Research Publication Certificate">
+            <div class="cert-thumb-wrap">
+              <img src="assets/certs/cert-ijarsct.jpg" alt="IJARSCT Research Paper Publication Certificate" />
+              <span class="cert-zoom-chip">Inspect Document</span>
+            </div>
+            <div class="cert-body">
+              <span class="cert-issuer">IJARSCT &bull; Crossref DOI: 10.48175/568</span>
+              <h3>Research Paper: Virtual Mouse Using Hand Gestures</h3>
+              <p>Vol. 4, Issue 1, Jan 2024 &bull; ISSN 2581-9429 &bull; Journal Impact Factor 7.53.</p>
+            </div>
+          </article>
+
+          <article class="cert-card reveal" data-cert="aicte-aiml" tabindex="0" role="button" aria-label="Inspect AICTE Google AI-ML Virtual Internship Certificate">
+            <div class="cert-thumb-wrap">
+              <img src="assets/certs/cert-aicte-aiml.jpg" alt="AICTE EduSkills Google AI-ML Virtual Internship Certificate" />
+              <span class="cert-zoom-chip">Inspect Document</span>
+            </div>
+            <div class="cert-body">
+              <span class="cert-issuer">AICTE &bull; EduSkills &bull; Google for Developers</span>
+              <h3>AI-ML Virtual Internship (10 Weeks)</h3>
+              <p>April &ndash; June 2025 &bull; Supported by India Edu Program, Google for Developers.</p>
+            </div>
+          </article>
+
+          <article class="cert-card reveal" data-cert="udemy-java" tabindex="0" role="button" aria-label="Inspect Udemy Java In-Depth Certificate">
+            <div class="cert-thumb-wrap">
+              <img src="assets/certs/cert-udemy-java.jpg" alt="Udemy Java In-Depth Certificate" />
+              <span class="cert-zoom-chip">Inspect Document</span>
+            </div>
+            <div class="cert-body">
+              <span class="cert-issuer">Udemy &bull; 76 Total Hours</span>
+              <h3>Java In-Depth: Complete Java Engineer</h3>
+              <p>Completed April 14, 2025 &bull; Certificate ID <code>UC-a624a94a-d5eb-4d8b-9a94-97a3d005f840</code>.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Additional Verified Badges Strip -->
+        <div class="extra-creds reveal">
+          <div class="extra-cred-pill">
+            <span class="cred-dot"></span>
+            <div>
+              <strong>Cognizant &times; Salesforce NPN Program</strong>
+              <span>Trailhead: 61,000+ Points &bull; 96 Badges &bull; 1 Super Badge</span>
+            </div>
+          </div>
+          <div class="extra-cred-pill">
+            <span class="cred-dot"></span>
+            <div>
+              <strong>SQL (Intermediate)</strong>
+              <span>Certified by HackerRank</span>
+            </div>
+          </div>
+          <div class="extra-cred-pill">
+            <span class="cred-dot"></span>
+            <div>
+              <strong>AWS For Everyone</strong>
+              <span>Cloud Foundations &bull; Udemy</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEYOND CODE: CHESS, JAPANESE & LEADERSHIP (Unique Candidate Edge) -->
+    <section class="section" id="beyond-code">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">The Human &amp; Strategic Edge</span>
+          <h2>Chess Precision, Japanese Discipline &amp; Campus Leadership</h2>
+          <p class="section-sub">
+            &ldquo;Technical skills win interviews; discipline, foresight, and cultural agility build extraordinary teams.&rdquo;
+          </p>
+        </div>
+
+        <div class="edge-grid">
+          <!-- Chess Winner Card -->
+          <article class="edge-card edge-card--chess reveal">
+            <div class="chess-bg-pattern" aria-hidden="true"></div>
+            <div class="edge-icon">&#9812;</div>
+            <span class="badge badge-gold">Competitive Strategy</span>
+            <h3>IEDSSA Zonal Chess Winner</h3>
+            <p class="edge-quote">
+              &ldquo;In chess, as in systems architecture, victory belongs to the player who sees three moves ahead under clock pressure.&rdquo;
+            </p>
+            <p>
+              Won the <strong>IEDSSA Zonal Chess Championship</strong> &mdash; sharpening pattern recognition, calm decision-making
+              under tight constraints, and structured problem-solving.
+            </p>
+          </article>
+
+          <!-- Japanese N5 Interactive Card -->
+          <article class="edge-card edge-card--jp reveal">
+            <div class="edge-icon jp-glyph">&#35486;</div>
+            <span class="badge badge-cyan">Global Readiness &bull; Polyglot</span>
+            <h3>Japanese (JLPT N5 &mdash; Pursuing)</h3>
+            <p class="edge-sub-inst">Savitribai Phule Pune University (SPPU) &bull; Dept. of Foreign Languages</p>
+
+            <div class="jp-interactive-box">
+              <div class="jp-phrase" id="jpPhraseDisplay">
+                <span class="jp-kanji">&#25913;&#21892; &bull; &#12371;&#12435;&#12395;&#12385;&#12399;&#12289;&#12450;&#12463;&#12471;&#12515;&#12479;&#12391;&#12377;&#12290;</span>
+                <span class="jp-meaning">Kaizen (Continuous Improvement) &bull; &ldquo;Hello, I am Akshata.&rdquo;</span>
+              </div>
+              <button type="button" class="btn btn-sm btn-outline" id="jpCycleBtn">
+                Next Japanese Principle &rarr;
+              </button>
+            </div>
+
+            <p class="lang-list">
+              <strong>Languages Spoken:</strong> English &bull; Hindi &bull; Marathi &bull; Japanese (N5 Pursuing)
+            </p>
+          </article>
+
+          <!-- Leadership & Honors Card -->
+          <article class="edge-card edge-card--lead reveal">
+            <div class="edge-icon">&#9733;</div>
+            <span class="badge badge-slate">Leadership &amp; Distinctions</span>
+            <h3>Leading Tech Communities</h3>
+            <ul class="leadership-list">
+              <li>
+                <strong>Technical Head</strong>
+                <span>PCCOE ACM-W Student Chapter (2025&ndash;26)</span>
+              </li>
+              <li>
+                <strong>Secretary</strong>
+                <span>PCCOE IoT Club (2025&ndash;2026)</span>
+              </li>
+              <li>
+                <strong>Student of the Year</strong>
+                <span>PCET&rsquo;s Pimpri Chinchwad Polytechnic</span>
+              </li>
+              <li>
+                <strong>Smart India Hackathon</strong>
+                <span>Qualified Internal Round</span>
+              </li>
+              <li>
+                <strong>Technical Event Coordinator</strong>
+                <span>End-to-end event planning, team coordination &amp; execution</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION TIMELINE -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Academic Excellence</span>
+          <h2>Consistent Top-Tier Academic Performance</h2>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card reveal">
+            <div class="edu-score">9.06<span>CGPA</span></div>
+            <span class="date-pill">Aug 2024 &ndash; May 2027</span>
+            <h3>B.Tech in Computer Engineering</h3>
+            <p class="edu-inst">Pimpri Chinchwad College of Engineering (PCCoE), Pune (Autonomous)</p>
+            <p class="edu-meta">Affiliated to Savitribai Phule Pune University (SPPU) &bull; Full-time</p>
+          </article>
+
+          <article class="edu-card reveal">
+            <div class="edu-score">94.46<span>%</span></div>
+            <span class="date-pill">Sept 2021 &ndash; Jun 2024</span>
+            <h3>Diploma in Computer Engineering</h3>
+            <p class="edu-inst">Pimpri Chinchwad Polytechnic, Pune</p>
+            <p class="edu-meta">Maharashtra State Board of Technical Education (MSBTE) &bull; Student of the Year</p>
+          </article>
+
+          <article class="edu-card reveal">
+            <div class="edu-score">93.40<span>%</span></div>
+            <span class="date-pill">Jun 2009 &ndash; Jun 2021</span>
+            <h3>Secondary School (10th Grade)</h3>
+            <p class="edu-inst">The Good Samaritan School, Pune</p>
+            <p class="edu-meta">Maharashtra State Board (MSBSHSE) &bull; Full-time</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & RECRUITER CTA -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-info">
+            <span class="eyebrow">Ready to Contribute From Day One</span>
+            <h2>Let&rsquo;s Build Something Extraordinary</h2>
+            <p class="contact-quote">
+              &ldquo;Hiring an engineer? Look for curiosity that ships, discipline that scales, and ownership that never needs chasing.&rdquo;
+            </p>
+
+            <div class="contact-links">
+              <a href="mailto:akshatam2511@gmail.com" class="contact-chip">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>akshatam2511@gmail.com</span>
+              </a>
+              <a href="tel:+919028530918" class="contact-chip">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span>+91 9028530918</span>
+              </a>
+              <a href="https://www.linkedin.com/in/akshata-majgaonkar-2ba51627b/" target="_blank" rel="noopener" class="contact-chip">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                <span>LinkedIn Profile</span>
+              </a>
+              <a href="https://github.com/AkshataM-25" target="_blank" rel="noopener" class="contact-chip">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                <span>GitHub (@AkshataM-25)</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <h3>Quick Recruiter Message</h3>
+            <div class="field">
+              <label for="senderName">Your Name / Organization</label>
+              <input type="text" id="senderName" name="senderName" placeholder="e.g., Priya Sharma &bull; Tech Talent Team" required />
+            </div>
+            <div class="field">
+              <label for="senderSubject">Role / Opportunity</label>
+              <input type="text" id="senderSubject" name="senderSubject" placeholder="e.g., SDE Intern / Graduate Engineer Role" required />
+            </div>
+            <div class="field">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="senderMessage" rows="3" placeholder="Share interview details or opportunity overview..." required></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Compose Email to Akshata</button>
+              <button type="button" class="btn btn-outline copy-trigger" data-copy="akshatam2511@gmail.com">Copy Email</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>Akshata Majgaonkar</strong> &bull; Pune, Maharashtra, India &bull;
+        &ldquo;Engineered with clarity, curiosity &amp; <span class="jp-glyph">改善</span> (Kaizen).&rdquo;
+      </p>
+      <div class="footer-links">
+        <a href="https://github.com/AkshataM-25" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/akshata-majgaonkar-2ba51627b/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="assets/docs/Akshata_Majgaonkar_Resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Certificate Lightbox Modal -->
+  <div class="modal-backdrop" id="certModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow" id="modalIssuer">Issuer</span>
+          <h3 id="modalTitle">Certificate Title</h3>
+        </div>
+        <button class="icon-btn" id="modalClose" type="button" aria-label="Close certificate preview">&times;</button>
+      </div>
+      <div class="modal-body">
+        <img id="modalImg" src="" alt="Certificate Preview" />
+      </div>
+      <div class="modal-foot">
+        <p id="modalDesc"></p>
+        <a id="modalPdfLink" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Open Official PDF</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
