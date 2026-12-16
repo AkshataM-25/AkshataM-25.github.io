@@ -163,6 +163,27 @@
       pdf: "assets/docs/Udemy_Java_In_Depth.pdf",
       desc: "Completed April 14, 2025 | Certificate ID: UC-a624a94a-d5eb-4d8b-9a94-97a3d005f840.",
     },
+    "udemy-aws": {
+      issuer: "Udemy • 39 Total Hours",
+      title: "AWS For Everyone",
+      img: "assets/certs/cert-udemy-aws.jpg",
+      pdf: "assets/docs/Udemy_AWS_For_Everyone.pdf",
+      desc: "Completed April 12, 2026 | Instructor: Ashish Prajapati | ID: UC-b0f6ce91-51d2-40cd-bca3-2aed664fa1d6.",
+    },
+    acmw: {
+      issuer: "PCCoE Dept. of Computer Engineering • ACM-W Student Chapter",
+      title: "Recognition of Service — Technical Head (2025–2026)",
+      img: "assets/certs/cert-acmw.jpg",
+      pdf: "assets/docs/PCCOE_ACMW_Service_Recognition.pdf",
+      desc: "Awarded in recognition of dedicated service and leadership as Technical Head of the PCCoE ACM-W Student Chapter.",
+    },
+    chess: {
+      issuer: "IEDSSA Maharashtra State • D-1 Zonal Sports Meet (2023–2024)",
+      title: "Certificate of Merit — Winner, Girls Tournament Chess",
+      img: "assets/certs/cert-chess.jpg",
+      pdf: "assets/docs/IEDSSA_Zonal_Chess_Winner.pdf",
+      desc: "Certificate No. IEDSSAZT2324-2907 | Pimpri-Chinchwad Polytechnic, Nigdi, Pune.",
+    },
   };
 
   const modal = document.getElementById("certModal");
@@ -212,12 +233,12 @@
     }
   });
 
-  // 8. Recruiter Quick Message -> mailto composer
+  // 8. Contact Form -> mailto composer
   const contactForm = document.getElementById("contactForm");
   contactForm?.addEventListener("submit", (e) => {
     e.preventDefault();
-    const name = document.getElementById("senderName")?.value.trim() || "Recruiter";
-    const subject = document.getElementById("senderSubject")?.value.trim() || "Portfolio Inquiry";
+    const name = document.getElementById("senderName")?.value.trim() || "Visitor";
+    const subject = document.getElementById("senderSubject")?.value.trim() || "Hello from your Portfolio";
     const message = document.getElementById("senderMessage")?.value.trim() || "";
     const mailtoBody = `Hi Akshata,\n\n${message}\n\nBest regards,\n${name}`;
     const mailtoUrl = `mailto:akshatam2511@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(mailtoBody)}`;
